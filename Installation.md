@@ -39,6 +39,12 @@ You may want to install FrontPress without install anything. [CDNJS.com hosts Fr
 * https://cdnjs.cloudflare.com/ajax/libs/frontpress/1.0.8/frontpress.v1.min.js
 
 
+## unpkg
+Use unpkg.com files the same way as cdnjs. [unpkg.com](http://unpkg.com) provides npm files on demand. All you need to do is to import some of these files for your project.
 
+* https://unpkg.com/frontpress@1.0.8/release/frontpress.js
+* https://unpkg.com/frontpress@1.0.8/release/frontpress.min.js
+* https://unpkg.com/frontpress@1.0.8/release/frontpress.v1.js
+* https://unpkg.com/frontpress@1.0.8/release/frontpress.v1.min.js
 
 
