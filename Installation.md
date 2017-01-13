@@ -1,5 +1,3 @@
-# FrontPress installation
-
 There are some ways to install and use FrontPress.
 
 ## FrontPress release files
