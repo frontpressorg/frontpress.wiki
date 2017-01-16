@@ -47,4 +47,10 @@ Use unpkg.com files the same way as cdnjs. [unpkg.com](http://unpkg.com) provide
 * https://unpkg.com/frontpress@1.0.8/release/frontpress.v1.js
 * https://unpkg.com/frontpress@1.0.8/release/frontpress.v1.min.js
 
+## jsDelivr
+[jsDelivr](https://www.jsdelivr.com/) is another host for opensource front-end projects. [FrontPress is hosted on jsDelivr](https://www.jsdelivr.com/projects/frontpress). All you need to do is to import some of these files for your project.
 
+* https://cdn.jsdelivr.net/frontpress/1.0.8/frontpress.min.js
+* https://cdn.jsdelivr.net/frontpress/1.0.8/frontpress.v1.min.js
+* https://cdn.jsdelivr.net/frontpress/1.0.8/frontpress.js
+* https://cdn.jsdelivr.net/frontpress/1.0.8/frontpress.v1.js
