@@ -1,1 +1,1 @@
-* [Installation](frontpress/Installation.md)
+* [Installation](Installation.md)
